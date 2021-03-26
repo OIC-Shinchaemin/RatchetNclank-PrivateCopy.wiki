@@ -1,3 +1,3 @@
 Welcome to the RatchetNclank-PrivateCopy wiki!
 
-init
+全体的な構成[全体的な構成]
